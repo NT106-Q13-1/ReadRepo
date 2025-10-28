@@ -41,7 +41,7 @@ ten-repo-nhom/
 |   |   └── Bai1.csproj
 |   └── ...
 |
-└── .gitignore                <-- File .gitignore (RẤT QUAN TRỌNG)
+└── .gitignore                <-- File .gitignore 
 └── README.md                 
 ```
 
